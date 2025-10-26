@@ -1,0 +1,10 @@
+.about h1 {
+  font-size: 2rem;
+  color: #10b981;
+}
+
+.about p {
+  font-size: 1.1rem;
+  color: #4b5563;
+  margin-top: 0.5rem;
+}
